@@ -17,6 +17,9 @@ This project contains structured solutions and analyses for a set of Natural Lan
 
 This research investigates the relationship between wearable technology usage, physical activity levels, and healthy lifestyle behaviours. Using quantitative survey data from 134 participants in Hamburg, Germany, the study evaluates whether wearable devices, including fitness trackers and smartwatches, are associated with improvements in physical activity, health management, and lifestyle behaviours. The research also examines demographic factors influencing wearable adoption, user engagement over time, and the psychological effects of wearable technology.
 
+# [Bachelor's Thesis Unilorin: Exploratory Analysis of Data on Cancer Patients](https://github.com/OpeyemiAyanwale/Wearable-Health-Analytics)
+
+This project investigates the relationship between patient characteristics and recorded cancer outcomes using historical hospital data. The research analysed 609 cancer patient records from the University of Ilorin Teaching Hospital, Nigeria, collected between 2006 and 2011.
 
 # [Exploring the Effects of Socioecobomic Factors on Well-beings](https://github.com/OpeyemiAyanwale/Effects-of-Socioeconomic-Factors-on-Well-being)
 
@@ -87,6 +90,4 @@ This project created the schema and database employees_db, which has four tables
 
 This project uses the dataset of the International Data Base (IDB) of the U.S. Census Bureau, which contains various demographic data (currently from 1950 to 2060) on all states and regions of the world recognized by the US Department of State. The dataset analyzed in this report is a small extract from the IDB for the year 2001-2021.
 
-# [Bachelor's Thesis Unilorin: Exploratory Analysis of Data on Cancer Patients](https://github.com/OpeyemiAyanwale/Wearable-Health-Analytics)
 
-This project investigates the relationship between patient characteristics and recorded cancer outcomes using historical hospital data. The research analysed 609 cancer patient records from the University of Ilorin Teaching Hospital, Nigeria, collected between 2006 and 2011.
